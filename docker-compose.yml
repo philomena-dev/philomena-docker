@@ -39,11 +39,13 @@ x-philomena: &philomena
     CDN_HOST: ${CDN_DOMAIN}
     CAMO_HOST: ${EXT_DOMAIN}
     IMAGE_URL_ROOT: https://${CDN_DOMAIN}/img
+    AUTOCOMPLETE_URL_ROOT: https://${CDN_DOMAIN}/autocomplete
     AVATAR_URL_ROOT: https://${CDN_DOMAIN}/avatars
     ADVERT_URL_ROOT: https://${CDN_DOMAIN}/spns
     BADGE_URL_ROOT: https://${CDN_DOMAIN}/badges
     TAG_URL_ROOT: https://${CDN_DOMAIN}/tags
     IMAGE_FILE_ROOT: images
+    AUTOCOMPLETE_FILE_ROOT: autocomplete
     AVATAR_FILE_ROOT: avatars
     ADVERT_FILE_ROOT: adverts
     BADGE_FILE_ROOT: badges
