@@ -11,6 +11,7 @@ map {path} {storage_key} {
 	~^/img/view/(.+)/([0-9]+).*\.([A-Za-z0-9]+)$ /images/${1}/${2}/full.${3}
 	~^/img/(.+)$ /images/${1}
 	~^/spns/(.+)$ /adverts/${1}
+	~^/autocomplete/(.+)$ /autocomplete/${1}
 	~^/avatars/(.+)$ /avatars/${1}
 	~^/badges/(.+)$ /badges/${1}
 	~^/tags/(.+)$ /tags/${1}
